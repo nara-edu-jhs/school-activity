@@ -1,8 +1,6 @@
 window.schoolConfig = {
-  apiKey: "AIzaSyB0gY5yfzQgf7S7o1nVzXRGABAXGSxL5GY",
-  authDomain: "school-activity-f56bf.firebaseapp.com",
-  projectId: "school-activity-f56bf",
-  storageBucket: "school-activity-f56bf.firebasestorage.app",
-  messagingSenderId: "560010869551",
-  appId: "1:560010869551:web:def87c35e643e18d5bbfda"
+ apiKey: "AIzaSyDPeKT6z6XIQEKZ7x7naaueOzAx7-kMqko",
+ authDomain: "school-activity-75185.firebaseapp.com",
+ projectId: "school-activity-75185",
+ appId: "1:557879734929:web:91ae6a887b2b179dc44530"
 };
